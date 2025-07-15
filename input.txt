@@ -1,0 +1,8 @@
+Erling Haaland,10,35
+Kevin De Bruyne,25,15
+Jack Grealish,12,10
+Phil Foden,15,20
+Bernardo Silva,18,8
+
+
+

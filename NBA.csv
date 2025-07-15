@@ -1,0 +1,498 @@
+Year;Pick;Name;Team;Earnings;Position;Height;Weight;Born;NBA Debut
+1989;1;Pervis Ellison;Sacramento Kings;24150000;PF, C;206;95;1967-04-03;November 14, 1989
+1989;2;Danny Ferry;Los Angeles Clippers;44243000;SF, PF;208;104;1966-10-17;November 2, 1990
+1989;3;Sean Elliott;San Antonio Spurs;42426666;SF;203;92;1968-02-02;November 4, 1989
+1989;4;Glen Rice;Miami Heat;68323900;SF;203;97;1967-05-28;November 3, 1989
+1989;5;J.R. Reid;Charlotte Hornets;18071000;PF, C;206;112;1968-03-31;November 3, 1989
+1989;6;Stacey King;Chicago Bulls;9030000;PF, C;211;104;1967-01-29;November 3, 1989
+1989;7;George McCloud;Indiana Pacers;15242150;SF;198;92;1967-05-27;November 3, 1989
+1989;8;Randy White;Dallas Mavericks;3437000;PF;203;108;1967-11-04;November 3, 1989
+1989;9;Tom Hammonds;Washington Bullets;11715000;PF;206;97;1967-03-27;November 3, 1989
+1989;10;Pooh Richardson;Minnesota Timberwolves;17588292;PG;185;81;1966-05-14;November 3, 1989
+1989;11;Nick Anderson;Orlando Magic;42530718;SG, SF;198;92;1968-01-20;November 4, 1989
+1989;12;Mookie Blaylock;New Jersey Nets;31790000;PG;183;81;1967-03-20;November 3, 1989
+1989;13;Michael Smith;Boston Celtics;1800000;PF;208;102;1965-05-19;November 17, 1989
+1989;14;Tim Hardaway;Golden State Warriors;46661390;PG;183;79;1966-09-01;November 3, 1989
+1989;15;Todd Lichti;Denver Nuggets;2460180;SG;193;92;1967-01-08;November 3, 1989
+1989;16;Dana Barros;Seattle SuperSonics;25587500;PG, SG;180;73;1967-04-13;November 3, 1989
+1989;17;Shawn Kemp;Seattle SuperSonics;91572963;PF, C;208;104;1969-11-26;November 3, 1989
+1989;18;B.J. Armstrong;Chicago Bulls;16380000;PG;188;79;1967-09-09;November 3, 1989
+1989;19;Kenny Payne;Philadelphia 76ers;1310000;SF;203;88;1966-11-25;November 4, 1989
+1989;20;Jeff Sanders;Chicago Bulls;1110000;SF, PF;203;102;1966-01-14;December 20, 1989
+1989;21;Blue Edwards;Utah Jazz;12085000;SG, SF;193;90;1965-10-31;November 3, 1989
+1989;22;Byron Irvin;Portland Trail Blazers;375000;SG;196;86;1966-12-02;November 7, 1989
+1989;23;Roy Marble;Atlanta Hawks;0;SG, SF;198;86;1966-12-13;November 3, 1989
+1989;24;Anthony Cook;Phoenix Suns;2295000;PF;206;92;1967-03-19;November 2, 1990
+1989;25;John Morton;Cleveland Cavaliers;806735;SG, SF;191;81;1967-05-18;November 4, 1989
+1989;26;Vlade Divac;Los Angeles Lakers;93120635;C;216;110;1968-02-03;November 3, 1989
+1989;27;Kenny Battle;Detroit Pistons;490000;SG;198;95;1964-10-10;November 3, 1989
+1989;28;Sherman Douglas;Miami Heat;23829250;PG;183;81;1966-09-15;November 3, 1989
+1989;29;Dyron Nix;Charlotte Hornets;0;SF;201;95;1967-02-11;November 3, 1989
+1989;30;Frank Kornet;Milwaukee Bucks;225000;PF;206;102;1967-01-27;November 16, 1989
+1989;31;Jeff Martin;Los Angeles Clippers;210000;PG, SG;196;88;1967-01-14;November 7, 1989
+1989;32;Stanley Brundy;New Jersey Nets;0;SF;198;95;1967-11-13;November 3, 1989
+1989;33;Jay Edwards;Los Angeles Clippers;0;SG;193;83;1969-01-03;January 22, 1990
+1989;34;Gary Leonard;Minnesota Timberwolves;330000;C;216;113;1967-02-16;November 17, 1989
+1989;35;Pat Durham;Dallas Mavericks;126000;SF;201;95;1967-03-10;March 16, 1993
+1989;36;Clifford Robinson;Portland Trail Blazers;0;PF, C, SF;208;102;1966-12-16;November 3, 1989
+1989;37;Michael Ansley;Orlando Magic;200000;SF;201;102;1967-02-08;November 6, 1989
+1989;38;Doug West;Minnesota Timberwolves;20845000;SG;198;90;1967-05-27;November 3, 1989
+1989;39;Ed Horton;Washington Bullets;0;PF;203;104;1967-12-17;November 3, 1989
+1989;40;Dino Radja;Boston Celtics;19729500;PF, C;211;102;1967-04-24;November 5, 1993
+1989;41;Doug Roth;Washington Bullets;0;C;211;115;1967-08-24;December 14, 1989
+1989;42;Michael Cutright;Denver Nuggets;0;G;193;95;1967-05-10;
+1989;43;Chucky Brown;Cleveland Cavaliers;3967250;SF, PF;201;97;1968-02-29;November 3, 1989
+1989;44;Reggie Cross;Philadelphia 76ers;0;C;203;111;1966-08-12;
+1989;45;Scott Haffner;Miami Heat;75000;PG;191;81;1966-02-02;November 3, 1989
+1989;46;Ricky Blanton;Phoenix Suns;8000;SF;201;97;1966-04-21;February 15, 1993
+1989;47;Reggie Turner;Denver Nuggets;0;F;201;102;1966-05-03;
+1989;48;Junie Lewis;Utah Jazz;0;G;185;81;1966-01-11;
+1989;49;Haywoode Workman;Atlanta Hawks;6880000;PG;188;81;1966-01-23;January 27, 1990
+1989;50;Brian Quinnett;New York Knicks;810000;SG;203;106;1966-05-30;November 4, 1989
+1989;51;Mike Morrison;Phoenix Suns;0;SG;193;88;1967-08-16;December 7, 1989
+1989;52;Greg Grant;Phoenix Suns;720000;PG;170;63;1966-08-29;November 3, 1989
+1989;53;Jeff Hodge;Dallas Mavericks;0;G;188;79;1966-11-18;
+1989;54;Toney Mack;Philadelphia 76ers;0;F;193;92;1967-05-03;
+1990;1;Derrick Coleman;New Jersey Nets;91366800;PF, C;208;104;1967-06-21;November 2, 1990
+1990;2;Gary Payton;Seattle SuperSonics;104367619;PG;193;81;1968-07-23;November 3, 1990
+1990;3;Mahmoud Abdul-Rauf;Denver Nuggets;19849500;PG;185;73;1969-03-09;November 10, 1990
+1990;4;Dennis Scott;Orlando Magic;25095000;SG, SF;203;103;1968-09-05;November 2, 1990
+1990;5;Kendall Gill;Charlotte Hornets;43466195;SG, SF;196;88;1968-05-25;November 2, 1990
+1990;6;Felton Spencer;Minnesota Timberwolves;0;C;213;120;1968-01-15;November 2, 1990
+1990;7;Lionel Simmons;Sacramento Kings;21432400;SF;201;95;1968-11-14;November 2, 1990
+1990;8;Bo Kimble;Los Angeles Clippers;5550000;SG;193;86;1966-04-09;November 2, 1990
+1990;9;Willie Burton;Miami Heat;6655500;SF;203;95;1968-05-26;November 2, 1990
+1990;10;Rumeal Robinson;Atlanta Hawks;4809750;PG;188;88;1966-11-13;November 2, 1990
+1990;11;Tyrone Hill;Golden State Warriors;51006229;PF, C;206;108;1968-03-19;November 2, 1990
+1990;12;Alec Kessler;Houston Rockets;0;PF, C;211;104;1967-01-13;November 2, 1990
+1990;13;Loy Vaught;Los Angeles Clippers;39759014;PF;206;104;1968-02-27;November 2, 1990
+1990;14;Travis Mays;Sacramento Kings;3000000;PG;188;86;1968-06-19;November 6, 1990
+1990;15;Dave Jamerson;Miami Heat;3408000;SG;196;86;1967-08-13;November 2, 1990
+1990;16;Terry Mills;Milwaukee Bucks;15987000;PF;208;104;1967-12-21;December 1, 1990
+1990;17;Jerrod Mustaf;New York Knicks;3277000;PF;208;107;1969-10-28;November 2, 1990
+1990;18;Duane Causwell;Sacramento Kings;17632092;C;213;108;1968-05-31;November 2, 1990
+1990;19;Dee Brown;Boston Celtics;24142000;PG, SG;185;72;1968-11-29;November 2, 1990
+1990;20;Gerald Glass;Minnesota Timberwolves;2658000;SF;196;100;1967-11-12;November 2, 1990
+1990;21;Jayson Williams;Phoenix Suns;63050000;PF, C;206;108;1968-02-22;November 2, 1990
+1990;22;Tate George;New Jersey Nets;2073260;PG, SG;196;86;1968-05-29;November 2, 1990
+1990;23;Anthony Bonner;Sacramento Kings;2826000;SF, PF;203;97;1968-06-08;December 11, 1990
+1990;24;Dwayne Schintzius;San Antonio Spurs;0;C;216;117;1968-10-14;November 8, 1990
+1990;25;Alaa Abdelnaby;Portland Trail Blazers;2844000;PF;208;108;1968-06-24;November 2, 1990
+1990;26;Lance Blanks;Detroit Pistons;0;SG;193;86;1966-09-09;November 2, 1990
+1990;27;Elden Campbell;Los Angeles Lakers;69175000;PF, C;211;97;1968-07-23;November 3, 1990
+1990;28;Les Jepsen;Golden State Warriors;2017000;C;213;107;1967-06-24;November 6, 1990
+1990;29;Toni Kukoč;Chicago Bulls;61488033;SF, PF;208;87;1968-09-18;November 5, 1993
+1990;30;Carl Herrera;Miami Heat;10887500;PF;206;97;1966-12-14;November 12, 1991
+1990;31;Negele Knight;Phoenix Suns;2589500;PG;185;79;1967-03-06;November 21, 1990
+1990;32;Brian Oliver;Philadelphia 76ers;1973000;SG;193;95;1968-06-01;November 2, 1990
+1990;33;Walter Palmer;Utah Jazz;640000;C;216;97;1968-10-23;November 2, 1990
+1990;34;Kevin Pritchard;Golden State Warriors;631000;PG;191;81;1967-07-17;November 2, 1990
+1990;35;Greg Foster;Washington Bullets;8888959;PF, C;211;108;1968-10-03;November 2, 1990
+1990;36;Trevor Wilson;Atlanta Hawks;650000;PF;201;95;1968-03-16;November 6, 1990
+1990;37;A.J. English;Washington Bullets;1306000;SG;191;79;1967-07-11;November 2, 1990
+1990;38;Jud Buechler;Seattle SuperSonics;14685000;SF;198;99;1968-06-19;November 2, 1990
+1990;39;Steve Scheffler;Charlotte Hornets;1640000;C;206;113;1967-09-03;November 6, 1990
+1990;40;Bimbo Coles;Sacramento Kings;20228000;PG;185;81;1968-04-22;November 2, 1990
+1990;41;Steve Bardo;Atlanta Hawks;375000;SG;196;86;1968-04-05;February 19, 1992
+1990;42;Marcus Liberty;Denver Nuggets;1480000;SF;203;92;1968-10-27;November 2, 1990
+1990;43;Tony Massenburg;San Antonio Spurs;12091098;PF, C;206;99;1967-07-31;November 3, 1990
+1990;44;Steve Henson;Milwaukee Bucks;992250;PG;180;80;1968-02-02;November 2, 1990
+1990;45;Antonio Davis;Indiana Pacers;87740000;PF, C;206;97;1968-10-31;November 5, 1993
+1990;46;Kenny Williams;Indiana Pacers;1150000;SF, PF;206;92;1969-06-09;November 2, 1990
+1990;47;Derek Strong;Philadelphia 76ers;20366200;PF;203;99;1968-02-09;March 22, 1992
+1990;48;Cedric Ceballos;Phoenix Suns;19962500;SF;201;99;1969-08-02;November 2, 1990
+1990;49;Phil Henderson;Dallas Mavericks;0;G;193;81;1968-04-17;
+1990;50;Miloš Babić;Phoenix Suns;200000;PF, C;213;108;1968-11-23;November 21, 1990
+1990;51;Tony Smith;Los Angeles Lakers;3567500;PG, SG;191;83;1968-06-14;November 9, 1990
+1990;52;Stefano Rusconi;Cleveland Cavaliers;415000;PF;206;108;1968-10-02;November 12, 1995
+1990;53;Abdul Shamsid-Deen;Seattle SuperSonics;0;C;208;102;1968-08-01;
+1990;54;Sean Higgins;San Antonio Spurs;1672250;SF, PF;206;92;1968-12-30;November 3, 1990
+1991;1;Larry Johnson;Charlotte Hornets;83132856;SF, PF;201;113;1969-03-14;November 1, 1991
+1991;2;Kenny Anderson;New Jersey Nets;63425200;PG;185;76;1970-10-09;November 9, 1991
+1991;3;Billy Owens;Sacramento Kings;26010200;SG, PF, SF;203;99;1969-05-01;November 5, 1991
+1991;4;Dikembe Mutombo;Denver Nuggets;143666581;C;218;111;1966-06-25;November 1, 1991
+1991;5;Steve Smith;Miami Heat;63827900;SG;203;90;1969-03-31;November 2, 1991
+1991;6;Doug Smith;Dallas Mavericks;7395000;PF;208;99;1969-09-17;November 5, 1991
+1991;7;Luc Longley;Minnesota Timberwolves;42784900;C;218;120;1969-01-19;November 30, 1991
+1991;8;Mark Macon;Denver Nuggets;7501000;PG, SG;196;83;1969-04-14;November 1, 1991
+1991;9;Stacey Augmon;Atlanta Hawks;30037500;SG, SF;203;92;1968-08-01;November 2, 1991
+1991;10;Bison Dele;Orlando Magic;0;PF, C;206;106;1969-04-06;November 20, 1991
+1991;11;Terrell Brandon;Cleveland Cavaliers;59585440;PG;180;81;1970-05-20;November 1, 1991
+1991;12;Greg Anthony;New York Knicks;18592250;PG;183;79;1967-11-15;November 1, 1991
+1991;13;Dale Davis;Indiana Pacers;77281958;PF, C;211;104;1969-03-25;November 18, 1991
+1991;14;Rich King;Seattle SuperSonics;2700000;C;218;117;1969-04-04;November 5, 1991
+1991;15;Anthony Avent;Atlanta Hawks;3410000;PF;206;106;1969-10-18;November 6, 1992
+1991;16;Chris Gatling;Golden State Warriors;29498827;PF, C;208;99;1967-09-03;November 1, 1991
+1991;17;Victor Alexander;Golden State Warriors;6477850;C;206;120;1969-08-31;November 1, 1991
+1991;18;Kevin Brooks;Milwaukee Bucks;3000000;SF;198;90;1969-10-12;November 2, 1991
+1991;19;LaBradford Smith;Washington Bullets;2320000;SG;191;90;1969-04-03;November 19, 1991
+1991;20;John Turner;Houston Rockets;615000;SF;203;111;1967-11-30;November 7, 1991
+1991;21;Eric Murdock;Utah Jazz;11147250;PG;185;86;1968-06-14;November 2, 1991
+1991;22;LeRon Ellis;Los Angeles Clippers;730000;C;206;102;1969-04-28;November 6, 1991
+1991;23;Stanley Roberts;Orlando Magic;18889824;C;213;129;1970-02-07;November 2, 1991
+1991;24;Rick Fox;Boston Celtics;34029278;SF;201;104;1969-07-24;November 1, 1991
+1991;25;Shaun Vandiver;Golden State Warriors;0;C;208;108;1968-06-15;
+1991;26;Mark Randall;Chicago Bulls;1630000;PF;203;106;1967-09-30;November 1, 1991
+1991;27;Pete Chilcutt;Sacramento Kings;5301300;PF;208;104;1968-09-14;November 1, 1991
+1991;28;Kevin Lynch;Charlotte Hornets;575000;SG;196;88;1968-12-24;December 6, 1991
+1991;29;George Ackles;Miami Heat;0;C;206;97;1967-07-04;
+1991;30;Rodney Monroe;Atlanta Hawks;217000;SG;191;83;1968-04-16;November 6, 1991
+1991;31;Randy Brown;Sacramento Kings;15162000;PG;188;86;1968-05-22;November 1, 1991
+1991;32;Chad Gallagher;Phoenix Suns;0;C;208;115;1969-05-30;February 5, 1994
+1991;33;Donald Hodge;Dallas Mavericks;3830000;PF, C;213;104;1969-02-25;November 1, 1991
+1991;34;Myron Brown;Minnesota Timberwolves;200000;PG;191;81;1969-11-03;November 17, 1991
+1991;35;Mike Iuzzolino;Dallas Mavericks;523500;PG;178;79;1968-01-22;November 1, 1991
+1991;36;Chris Corchiani;Orlando Magic;450000;PG;183;83;1968-03-28;January 4, 1992
+1991;37;Elliot Perry;Los Angeles Clippers;11699000;PG;183;68;1969-03-28;November 1, 1991
+1991;38;Joe Wylie;Los Angeles Clippers;0;C;206;95;1968-02-10;
+1991;39;Jimmy Oliver;Cleveland Cavaliers;479721;SG;196;92;1969-07-12;November 1, 1991
+1991;40;Doug Overton;Detroit Pistons;4800544;PG;191;86;1969-08-03;November 15, 1992
+1991;41;Sean Green;Indiana Pacers;885000;SG;196;95;1970-02-02;November 2, 1991
+1991;42;Steve Hood;Sacramento Kings;0;F;201;83;1968-04-04;
+1991;43;Lamont Strothers;Golden State Warriors;150000;SG;193;86;1968-05-10;January 11, 1992
+1991;44;Alvaro Teheran;Philadelphia 76ers;0;C;216;106;1966-01-06;
+1991;45;Bobby Phills;Milwaukee Bucks;0;SG;196;95;1969-12-20;March 22, 1992
+1991;46;Richard Dumas;Phoenix Suns;1665000;SF, PF;201;90;1969-05-19;December 18, 1992
+1991;47;Keith Hughes;Houston Rockets;0;F;203;106;1968-06-29;
+1991;48;Isaac Austin;Utah Jazz;22626666;C;208;115;1969-08-18;November 2, 1991
+1991;49;Greg Sutton;San Antonio Spurs;564500;PG;188;77;1967-12-03;November 1, 1991
+1991;50;Joey Wright;Phoenix Suns;0;G;191;83;1968-09-04;
+1991;51;Žan Tabak;Houston Rockets;5200000;C;213;111;1970-06-15;November 5, 1994
+1991;52;Anthony Jones;Los Angeles Lakers;0;F;201;90;1967-03-21;
+1991;53;Von McDade;New Jersey Nets;0;G;193;83;1967-06-07;
+1991;54;Marcus Kennedy;Portland Trail Blazers;0;C;201;106;1967-01-29;
+1992;1;Shaquille O'Neal;Orlando Magic;292198327;C;216;147;1972-03-06;November 6, 1992
+1992;2;Alonzo Mourning;Charlotte Hornets;143906333;PF, C;208;108;1970-02-08;November 13, 1992
+1992;3;Christian Laettner;Minnesota Timberwolves;61485000;PF, C;211;106;1969-08-17;November 6, 1992
+1992;4;Jim Jackson;Dallas Mavericks;31245511;SG, SF;198;99;1970-10-14;March 5, 1993
+1992;5;LaPhonso Ellis;Denver Nuggets;27939000;SF, PF;203;108;1970-05-05;November 7, 1992
+1992;6;Tom Gugliotta;Washington Bullets;80594535;SF, PF;208;108;1969-12-19;November 6, 1992
+1992;7;Walt Williams;Sacramento Kings;28423500;SF;203;99;1970-04-16;November 6, 1992
+1992;8;Todd Day;Milwaukee Bucks;12119250;SG;198;85;1970-01-07;November 6, 1992
+1992;9;Clarence Weatherspoon;Philadelphia 76ers;37193000;SF, PF;198;108;1970-09-08;November 6, 1992
+1992;10;Adam Keefe;Atlanta Hawks;18640000;PF, C, SF;206;104;1970-02-22;November 6, 1992
+1992;11;Robert Horry;Houston Rockets;53745000;SF, PF;208;108;1970-08-25;November 6, 1992
+1992;12;Harold Miner;Miami Heat;5290000;SG;196;95;1971-05-05;November 7, 1992
+1992;13;Bryant Stith;Denver Nuggets;32181000;SG;196;94;1970-12-10;November 7, 1992
+1992;14;Malik Sealy;Indiana Pacers;0;SG, SF;203;86;1970-02-01;November 7, 1992
+1992;15;Anthony Peeler;Los Angeles Lakers;24101312;SG;193;94;1969-11-25;November 6, 1992
+1992;16;Randy Woods;Los Angeles Clippers;2450000;PG;178;83;1970-09-23;November 10, 1992
+1992;17;Doug Christie;Seattle SuperSonics;51591438;SG, SF;198;90;1970-05-09;March 12, 1993
+1992;18;Tracy Murray;San Antonio Spurs;22261537;SF;201;102;1971-07-25;November 8, 1992
+1992;19;Don MacLean;Detroit Pistons;16033350;SF, PF;208;106;1970-01-16;November 6, 1992
+1992;20;Hubert Davis;New York Knicks;16800500;PG, SG;196;83;1970-05-17;November 7, 1992
+1992;21;Jon Barry;Boston Celtics;19825000;SG;193;88;1969-07-25;December 8, 1992
+1992;22;Oliver Miller;Phoenix Suns;7145338;PF, C;206;127;1970-04-06;November 7, 1992
+1992;23;Lee Mayberry;Milwaukee Bucks;6935000;PG;185;78;1970-06-12;November 6, 1992
+1992;24;Latrell Sprewell;Golden State Warriors;97060000;SG, SF;196;86;1970-09-08;November 6, 1992
+1992;25;Elmore Spencer;Los Angeles Clippers;3757000;C;213;122;1969-12-06;November 6, 1992
+1992;26;Dave Johnson;Portland Trail Blazers;1150000;SG;201;95;1970-11-16;November 8, 1992
+1992;27;Byron Houston;Chicago Bulls;2600000;PF;196;113;1969-11-22;November 6, 1992
+1992;28;Marlon Maxey;Minnesota Timberwolves;975000;PF;203;113;1969-02-19;December 3, 1992
+1992;29;P.J. Brown;New Jersey Nets;69539200;PF, C;211;102;1969-10-14;November 5, 1993
+1992;30;Sean Rooks;Dallas Mavericks;0;C;208;113;1969-09-09;November 7, 1992
+1992;31;Reggie Smith;Portland Trail Blazers;633000;PF, C;208;108;1970-08-21;November 8, 1992
+1992;32;Brent Price;Washington Bullets;20456750;PG;185;74;1968-12-09;November 6, 1992
+1992;33;Corey Williams;Chicago Bulls;200000;PG;188;86;1970-04-24;November 6, 1992
+1992;34;Chris Smith;Minnesota Timberwolves;825000;PG, SG;191;86;1970-05-17;November 6, 1992
+1992;35;Tony Bennett;Charlotte Hornets;546000;PG;183;79;1969-06-01;November 6, 1992
+1992;36;Duane Cooper;Los Angeles Lakers;290000;PG;185;83;1969-06-25;November 6, 1992
+1992;37;Isaiah Morris;Miami Heat;140000;SF;203;103;1969-04-02;November 14, 1992
+1992;38;Elmer Bennett;Atlanta Hawks;0;PG;183;77;1970-02-13;January 27, 1995
+1992;39;Litterial Green;Chicago Bulls;637500;PG;185;83;1970-03-07;November 12, 1992
+1992;40;Steve Rogers;New Jersey Nets;0;G;196;86;1968-07-30;
+1992;41;Popeye Jones;Houston Rockets;17261288;PF;203;113;1970-06-17;November 5, 1993
+1992;42;Matt Geiger;Miami Heat;44404000;C;213;110;1969-09-10;November 24, 1992
+1992;43;Sasha Danilović;Golden State Warriors;3347000;SG;196;90;1970-02-26;November 4, 1995
+1992;44;Henry Williams;San Antonio Spurs;0;G;185;77;1970-06-06;
+1992;45;Chris King;Seattle SuperSonics;225000;SF;203;97;1969-07-24;December 14, 1993
+1992;46;Robert Werdann;Denver Nuggets;793471;C;211;113;1970-09-12;November 8, 1992
+1992;47;Darren Morningstar;Boston Celtics;43000;C;208;106;1969-04-22;November 5, 1993
+1992;48;Brian Davis;Phoenix Suns;150000;SF;201;90;1970-06-21;November 5, 1993
+1992;49;Ron Ellis;Phoenix Suns;0;F;201;97;1968-09-18;
+1992;50;Matt Fish;Golden State Warriors;547500;C;211;106;1969-11-18;November 4, 1994
+1992;51;Tim Burroughs;Minnesota Timberwolves;0;C;203;113;1969-10-14;
+1992;52;Matt Steigenga;Chicago Bulls;0;SF;201;102;1970-03-27;April 13, 1997
+1992;53;Curtis Blair;Houston Rockets;0;G;191;84;1970-09-24;
+1992;54;Brett Roberts;Sacramento Kings;0;F;203;104;1970-03-24;
+1993;1;Chris Webber;Orlando Magic;178230697;PF, C;208;111;1973-03-01;November 9, 1993
+1993;2;Shawn Bradley;Philadelphia 76ers;69580000;C;229;106;1972-03-22;November 5, 1993
+1993;3;Anfernee Hardaway;Golden State Warriors;120469142;SF, SG, PG;201;88;1971-07-18;November 5, 1993
+1993;4;Jamal Mashburn;Dallas Mavericks;75623634;SF;203;108;1972-11-29;November 5, 1993
+1993;5;Isaiah Rider;Minnesota Timberwolves;26398797;SG;196;97;1971-03-12;November 5, 1993
+1993;6;Calbert Cheaney;Washington Bullets;30030000;SG, SF;201;94;1971-07-17;November 5, 1993
+1993;7;Bobby Hurley;Sacramento Kings;16950000;PG;183;74;1971-06-28;November 5, 1993
+1993;8;Vin Baker;Milwaukee Bucks;97390894;PF, C;211;105;1971-11-23;November 5, 1993
+1993;9;Rodney Rogers;Denver Nuggets;26721600;SF, PF;201;106;1971-06-20;November 5, 1993
+1993;10;Lindsey Hunter;Detroit Pistons;34640600;PG, SG;188;77;1970-12-03;November 5, 1993
+1993;11;Allan Houston;Detroit Pistons;117556500;SG;198;90;1971-04-20;November 5, 1993
+1993;12;George Lynch;Los Angeles Lakers;27695000;SG, SF;203;98;1970-09-03;November 6, 1993
+1993;13;Terry Dehere;Los Angeles Clippers;8048625;PG, SG;188;86;1971-09-12;November 5, 1993
+1993;14;Scott Haskin;Indiana Pacers;3219000;C;211;113;1970-09-19;November 6, 1993
+1993;15;Doug Edwards;Atlanta Hawks;5837500;PF;201;99;1971-01-21;December 28, 1993
+1993;16;Rex Walters;New Jersey Nets;8462500;PG, SG;193;86;1970-03-12;November 5, 1993
+1993;17;Greg Graham;Charlotte Hornets;5600000;SG;193;78;1970-11-26;November 6, 1993
+1993;18;Luther Wright;Utah Jazz;1495000;C;218;122;1971-09-22;November 5, 1993
+1993;19;Acie Earl;Boston Celtics;5200000;C;208;108;1970-06-23;November 5, 1993
+1993;20;Scott Burrell;Charlotte Hornets;7200000;SF;201;98;1971-01-12;November 23, 1993
+1993;21;James Robinson;Portland Trail Blazers;11854167;PG;188;81;1970-08-31;November 5, 1993
+1993;22;Chris Mills;Cleveland Cavaliers;37370000;SF, PF;198;97;1970-01-25;November 5, 1993
+1993;23;Ervin Johnson;Seattle SuperSonics;32326654;C;211;111;1967-12-21;November 6, 1993
+1993;24;Sam Cassell;Houston Rockets;58419775;PG;191;83;1969-11-18;November 5, 1993
+1993;25;Corie Blount;Chicago Bulls;14441735;PF, C;206;108;1969-01-04;November 5, 1993
+1993;26;Geert Hammink;Orlando Magic;250000;C;213;118;1969-07-12;April 24, 1994
+1993;27;Malcolm Mackey;Phoenix Suns;550000;C;206;112;1970-07-11;January 13, 1994
+1993;28;Lucious Harris;Dallas Mavericks;19970000;PG, SG;196;86;1970-12-18;November 5, 1993
+1993;29;Sherron Mills;Minnesota Timberwolves;0;F;203;99;1971-07-29;
+1993;30;Gheorghe Mureșan;Washington Bullets;8848500;C;231;137;1971-02-14;November 17, 1993
+1993;31;Evers Burns;Sacramento Kings;150000;PF;203;117;1971-08-24;November 24, 1993
+1993;32;Alphonso Ford;Philadelphia 76ers;0;PG, SG;185;86;1971-10-31;March 22, 1994
+1993;33;Eric Riley;Dallas Mavericks;1342706;C;213;111;1970-06-02;November 5, 1993
+1993;34;Darnell Mee;Golden State Warriors;400000;SG;196;79;1971-02-11;November 5, 1993
+1993;35;Ed Stokes;Miami Heat;272500;C;213;119;1971-09-03;November 12, 1997
+1993;36;John Best;New Jersey Nets;0;F;203;97;1971-03-27;
+1993;37;Nick Van Exel;Los Angeles Lakers;74408867;PG, SG;185;77;1971-11-27;November 5, 1993
+1993;38;Conrad McRae;Washington Bullets;0;C;208;100;1971-01-11;
+1993;39;Thomas Hill;Indiana Pacers;0;G;196;90;1971-08-31;
+1993;40;Rich Manning;Atlanta Hawks;247500;PF;211;114;1970-06-23;January 27, 1996
+1993;41;Anthony Reed;Chicago Bulls;0;F;198;99;1971-01-03;
+1993;42;Adonis Jordan;Seattle SuperSonics;350000;PG;180;77;1970-08-21;November 20, 1993
+1993;43;Josh Grant;Denver Nuggets;150000;PF;206;101;1967-08-07;November 5, 1993
+1993;44;Alex Holcombe;Sacramento Kings;0;F;206;110;1969-11-22;
+1993;45;Bryon Russell;Utah Jazz;25806501;SG, SF;201;102;1970-12-31;November 5, 1993
+1993;46;Richard Petruška;Houston Rockets;205000;C;208;117;1969-01-25;November 18, 1993
+1993;47;Chris Whitney;San Antonio Spurs;14192900;PG;183;76;1971-10-05;November 5, 1993
+1993;48;Kevin Thompson;Portland Trail Blazers;150000;C;211;117;1971-02-07;November 18, 1993
+1993;49;Mark Buford;Phoenix Suns;0;C;208;122;1970-10-08;
+1993;50;Marcelo Nicola;Houston Rockets;0;F;208;102;1971-05-12;
+1993;51;Spencer Dunkley;Indiana Pacers;0;C;208;104;1969-09-05;
+1993;52;Mike Peplowski;Sacramento Kings;397500;C;208;122;1970-10-15;November 5, 1993
+1993;53;Leonard White;Los Angeles Clippers;0;F;196;97;1971-02-21;
+1993;54;Byron Wilson;Phoenix Suns;0;G;191;97;1971-09-01;
+1994;1;Glenn Robinson;Milwaukee Bucks;80221250;SF;201;102;1973-01-10;November 5, 1994
+1994;2;Jason Kidd;Dallas Mavericks;187675468;PG, SG;193;92;1973-03-23;November 5, 1994
+1994;3;Grant Hill;Detroit Pistons;142854650;SG, SF;203;102;1972-10-05;November 4, 1994
+1994;4;Donyell Marshall;Minnesota Timberwolves;72417867;SF, PF;206;98;1973-05-18;November 4, 1994
+1994;5;Juwan Howard;Washington Bullets;151465633;PF, C, SF;206;108;1973-02-07;November 19, 1994
+1994;6;Sharone Wright;Philadelphia 76ers;15120000;C;211;117;1973-01-30;November 4, 1994
+1994;7;Lamond Murray;Los Angeles Clippers;43518500;SF;201;107;1973-04-20;November 4, 1994
+1994;8;Brian Grant;Sacramento Kings;109842052;PF, C, SF;206;115;1972-03-05;November 4, 1994
+1994;9;Eric Montross;Boston Celtics;0;C;213;122;1971-09-23;November 4, 1994
+1994;10;Eddie Jones;Los Angeles Lakers;101254222;SG, SF;198;86;1971-10-20;November 4, 1994
+1994;11;Carlos Rogers;Seattle SuperSonics;11767350;PF, C;211;99;1971-02-06;November 8, 1994
+1994;12;Khalid Reeves;Miami Heat;9013309;PG;191;90;1972-07-15;November 4, 1994
+1994;13;Jalen Rose;Denver Nuggets;102438250;SF, SG, PG;203;95;1973-01-30;November 4, 1994
+1994;14;Yinka Dare;New Jersey Nets;0;C;213;120;1972-10-10;November 11, 1994
+1994;15;Eric Piatkowski;Indiana Pacers;27548938;SG, SF;201;97;1970-09-30;November 4, 1994
+1994;16;Clifford Rozier;Golden State Warriors;0;C;211;111;1972-10-31;November 12, 1994
+1994;17;Aaron McKie;Portland Trail Blazers;51962874;SF, SG, PG;196;94;1972-10-02;November 4, 1994
+1994;18;Eric Mobley;Milwaukee Bucks;0;C;211;106;1970-02-01;November 4, 1994
+1994;19;Tony Dumas;Dallas Mavericks;4060000;SG;198;86;1972-08-25;November 5, 1994
+1994;20;B.J. Tyler;Philadelphia 76ers;6825000;PG;185;83;1971-04-30;November 4, 1994
+1994;21;Dickey Simpkins;Chicago Bulls;5296190;PF, C;206;112;1972-04-06;November 4, 1994
+1994;22;Bill Curley;San Antonio Spurs;6768167;SF, PF;206;99;1972-05-29;November 5, 1994
+1994;23;Wesley Person;Phoenix Suns;45095000;SG, SF;198;88;1971-03-28;November 4, 1994
+1994;24;Monty Williams;New York Knicks;7945785;SF;203;102;1971-10-08;November 8, 1994
+1994;25;Greg Minor;Los Angeles Clippers;13175000;SG, SF;198;95;1971-09-18;November 11, 1994
+1994;26;Charlie Ward;New York Knicks;34300500;PG;188;86;1970-10-12;November 12, 1994
+1994;27;Brooks Thompson;Orlando Magic;0;PG;193;87;1970-07-19;November 5, 1994
+1994;28;Deon Thomas;Dallas Mavericks;0;F;206;107;1971-02-24;
+1994;29;Antonio Lang;Phoenix Suns;1268000;SF, PF;203;92;1972-05-15;November 4, 1994
+1994;30;Howard Eisley;Minnesota Timberwolves;37227067;PG, SG;188;80;1972-12-04;November 4, 1994
+1994;31;Rodney Dent;Orlando Magic;0;C;206;116;1970-12-25;
+1994;32;Jim McIlvaine;Washington Bullets;32125000;C;216;108;1972-07-30;November 15, 1994
+1994;33;Derrick Alston;Philadelphia 76ers;500000;C;211;102;1972-08-20;November 4, 1994
+1994;34;Gaylon Nickerson;Atlanta Hawks;152900;SG;191;86;1969-02-05;December 29, 1996
+1994;35;Michael Smith;Sacramento Kings;15420000;SF, PF;203;104;1972-03-28;November 4, 1994
+1994;36;Andrei Fetisov;Boston Celtics;0;F;208;99;1972-01-19;
+1994;37;Dontonio Wingfield;Seattle SuperSonics;1475000;SF;203;116;1974-06-23;November 13, 1994
+1994;38;Darrin Hancock;Charlotte Hornets;622500;SF;201;92;1971-11-03;November 5, 1994
+1994;39;Anthony Miller;Golden State Warriors;1551368;PF;206;102;1971-10-22;November 4, 1994
+1994;40;Jeff Webster;Miami Heat;0;SF;203;105;1971-02-19;November 3, 1995
+1994;41;William Njoku;Indiana Pacers;0;F;206;97;1972-03-05;
+1994;42;Gary Collier;Cleveland Cavaliers;0;F;193;88;1971-10-08;
+1994;43;Shawnelle Scott;Portland Trail Blazers;1939350;C;208;113;1972-06-16;January 13, 1997
+1994;44;Damon Bailey;Indiana Pacers;0;G;191;90;1971-10-21;
+1994;45;Dwayne Morton;Golden State Warriors;150000;PG;201;88;1971-08-08;December 12, 1994
+1994;46;Voshon Lenard;Milwaukee Bucks;25584983;SG;193;92;1973-05-14;January 6, 1996
+1994;47;Jamie Watson;Utah Jazz;2400000;SF;201;86;1972-02-23;November 4, 1994
+1994;48;Jevon Crudup;Detroit Pistons;0;F;198;114;1972-04-27;
+1994;49;Kris Bruton;Chicago Bulls;0;F;201;98;1971-01-10;
+1994;50;Charles Claxton;Phoenix Suns;0;C;213;120;1970-12-13;November 3, 1995
+1994;51;Lawrence Funderburke;Sacramento Kings;15025000;PF;206;104;1970-12-15;November 2, 1997
+1994;52;Anthony Goldwire;Phoenix Suns;911290;PG;185;82;1971-09-06;January 24, 1996
+1994;53;Albert Burditt;Houston Rockets;0;F;203;104;1972-05-15;
+1994;54;Željko Rebrača;Seattle SuperSonics;20290000;C;213;116;1972-04-09;October 30, 2001
+1995;1;Joe Smith;Golden State Warriors;61220796;PF, C, SF;208;102;1975-07-26;November 3, 1995
+1995;2;Antonio McDyess;Los Angeles Clippers;116638859;PF, C;206;99;1974-09-07;November 3, 1995
+1995;3;Jerry Stackhouse;Philadelphia 76ers;84406843;SG, SF;198;98;1974-11-05;November 3, 1995
+1995;4;Rasheed Wallace;Washington Bullets;158110581;PF, C;211;102;1974-09-17;November 3, 1995
+1995;5;Kevin Garnett;Minnesota Timberwolves;343872398;PF, C, SF;211;108;1976-05-19;November 3, 1995
+1995;6;Bryant Reeves;Vancouver Grizzlies;55638898;C;213;124;1973-06-08;November 3, 1995
+1995;7;Damon Stoudamire;Toronto Raptors;99672198;PG;178;77;1973-09-03;November 3, 1995
+1995;8;Shawn Respert;Portland Trail Blazers;4251120;SG;185;88;1972-02-06;November 4, 1995
+1995;9;Ed O'Bannon;New Jersey Nets;3908640;SG, SF;203;100;1972-08-14;November 3, 1995
+1995;10;Kurt Thomas;Miami Heat;63543623;PF, C;206;104;1972-10-04;November 4, 1995
+1995;11;Gary Trent;Milwaukee Bucks;11406473;PF, C, SF;203;113;1974-09-22;November 3, 1995
+1995;12;Cherokee Parks;Dallas Mavericks;11145371;PF, C;211;106;1972-10-11;November 3, 1995
+1995;13;Corliss Williamson;Sacramento Kings;42673520;SF, PF;201;111;1973-12-04;December 10, 1995
+1995;14;Eric Williams;Boston Celtics;39835520;SG, SF;203;99;1972-07-17;November 3, 1995
+1995;15;Brent Barry;Denver Nuggets;53464860;SG, SF;198;83;1971-12-31;November 3, 1995
+1995;16;Alan Henderson;Atlanta Hawks;50546560;PF, C, SF;206;106;1972-12-02;November 3, 1995
+1995;17;Bob Sura;Cleveland Cavaliers;45395918;PG, SG;196;90;1973-03-25;November 3, 1995
+1995;18;Theo Ratliff;Detroit Pistons;102351958;PF, C;208;102;1973-04-17;November 3, 1995
+1995;19;Randolph Childress;Detroit Pistons;3092320;PG;188;85;1972-09-21;November 3, 1995
+1995;20;Jason Caffey;Chicago Bulls;34068568;PF;203;115;1973-06-12;November 3, 1995
+1995;21;Michael Finley;Phoenix Suns;138576839;SG, SF;201;97;1973-03-06;November 3, 1995
+1995;22;George Zídek;Charlotte Hornets;2081200;C;213;113;1973-08-02;November 3, 1995
+1995;23;Travis Best;Indiana Pacers;18211679;PG;180;82;1972-07-12;November 3, 1995
+1995;24;Loren Meyer;Dallas Mavericks;2367760;PF, C;208;116;1972-12-30;November 3, 1995
+1995;25;David Vaughn;Orlando Magic;2291840;PF;206;108;1973-03-23;November 4, 1995
+1995;26;Sherell Ford;Seattle SuperSonics;1670800;SF;201;95;1972-08-26;November 3, 1995
+1995;27;Mario Bennett;Phoenix Suns;1937500;SF, PF;198;106;1973-08-01;March 5, 1996
+1995;28;Greg Ostertag;Utah Jazz;48251390;C;218;127;1973-03-06;November 3, 1995
+1995;29;Cory Alexander;San Antonio Spurs;12161158;PG, SG;185;83;1973-06-22;November 4, 1995
+1995;30;Lou Roe;Detroit Pistons;544912;SF;201;99;1972-07-14;November 3, 1995
+1995;31;Dragan Tarlać;Chicago Bulls;2500000;C;208;117;1973-05-09;November 3, 2000
+1995;32;Terrence Rencher;Washington Bullets;200000;PG;191;83;1973-02-19;November 4, 1995
+1995;33;Junior Burrough;Boston Celtics;300000;PF;203;109;1973-01-18;November 3, 1995
+1995;34;Andrew DeClercq;Golden State Warriors;17908500;C;208;104;1973-02-01;January 24, 1996
+1995;35;Jimmy King;Toronto Raptors;630000;SG;196;95;1973-08-09;November 3, 1995
+1995;36;Lawrence Moten;Vancouver Grizzlies;601000;SG;196;83;1972-03-25;November 3, 1995
+1995;37;Frankie King;Los Angeles Lakers;200000;PG, SG;185;83;1972-06-06;November 4, 1995
+1995;38;Rashard Griffith;Milwaukee Bucks;0;C;211;124;1974-10-08;
+1995;39;Donny Marshall;Cleveland Cavaliers;1190000;SF;201;104;1972-07-17;November 3, 1995
+1995;40;Dwayne Whitfield;Golden State Warriors;0;PF;206;108;1972-08-21;February 27, 1996
+1995;41;Erik Meek;Houston Rockets;0;C;208;111;1973-01-17;
+1995;42;Donnie Boyce;Atlanta Hawks;497500;SG;196;88;1973-09-02;March 12, 1996
+1995;43;Eric Snow;Milwaukee Bucks;51223850;PG, SG;191;86;1973-04-24;November 3, 1995
+1995;44;Anthony Pelle;Denver Nuggets;0;C;213;117;1972-12-01;
+1995;45;Troy Brown;Atlanta Hawks;0;C;203;107;1971-04-03;
+1995;46;George Banks;Miami Heat;0;F;201;95;1972-10-09;
+1995;47;Tyus Edney;Sacramento Kings;1381000;PG;178;68;1973-02-14;November 3, 1995
+1995;48;Mark Davis;Minnesota Timberwolves;880200;SF;201;95;1973-04-26;November 3, 1995
+1995;49;Jerome Allen;Minnesota Timberwolves;992500;SG;193;83;1973-01-28;November 3, 1995
+1995;50;Martin Lewis;Golden State Warriors;200000;SF;196;95;1975-04-28;February 22, 1996
+1995;51;Dejan Bodiroga;Sacramento Kings;0;F;206;96;1973-03-02;
+1995;52;Fred Hoiberg;Indiana Pacers;10432079;SG;193;92;1972-10-15;November 4, 1995
+1995;53;Constantin Popa;Los Angeles Clippers;0;C;221;106;1971-02-18;
+1995;54;Eurelijus Žukauskas;Seattle SuperSonics;0;C;218;115;1973-08-22;
+1995;55;Michael McDonald;Golden State Warriors;0;C;208;105;1969-02-13;January 27, 1998
+1995;56;Chris Carr;Phoenix Suns;4140000;SG, SF;196;93;1974-03-12;November 3, 1995
+1995;57;Cuonzo Martin;Atlanta Hawks;0;SG;196;96;1971-09-23;April 5, 1996
+1995;58;Don Reid;Detroit Pistons;6111000;PF;203;113;1973-12-30;November 4, 1995
+1996;1;Allen Iverson;Philadelphia 76ers;154494445;PG, SG;183;74;1975-06-07;November 1, 1996
+1996;2;Marcus Camby;Toronto Raptors;130044549;PF, C;211;99;1974-03-22;November 1, 1996
+1996;3;Shareef Abdur-Rahim;Vancouver Grizzlies;101221760;PF, C, SF;206;102;1976-12-11;November 1, 1996
+1996;4;Stephon Marbury;Milwaukee Bucks;151115945;PG;188;81;1977-02-20;November 1, 1996
+1996;5;Ray Allen;Minnesota Timberwolves;184356410;SG;196;92;1975-07-20;November 1, 1996
+1996;6;Antoine Walker;Boston Celtics;108142015;PF;206;101;1976-08-12;November 1, 1996
+1996;7;Lorenzen Wright;Los Angeles Clippers;0;C;211;102;1975-11-04;November 5, 1996
+1996;8;Kerry Kittles;New Jersey Nets;55580373;SG;196;81;1974-06-12;November 1, 1996
+1996;9;Samaki Walker;Dallas Mavericks;15974856;PF, C;206;108;1976-02-25;November 12, 1996
+1996;10;Erick Dampier;Indiana Pacers;97963871;C;211;120;1975-07-14;November 6, 1996
+1996;11;Todd Fuller;Golden State Warriors;4975240;C;211;115;1974-07-25;November 1, 1996
+1996;12;Vitaly Potapenko;Cleveland Cavaliers;40637644;C;208;127;1975-03-21;November 1, 1996
+1996;13;Kobe Bryant;Charlotte Hornets;0;SG, SF;198;96;1978-08-23;November 3, 1996
+1996;14;Peja Stojaković;Sacramento Kings;97956720;SF;208;103;1977-06-09;February 5, 1999
+1996;15;Steve Nash;Phoenix Suns;146936620;PG;191;88;1974-02-07;November 1, 1996
+1996;16;Tony Delk;Charlotte Hornets;19911680;PG, SG;185;85;1974-01-28;November 3, 1996
+1996;17;Jermaine O'Neal;Portland Trail Blazers;168794021;PF, C;211;102;1978-10-13;December 5, 1996
+1996;18;John Wallace;New York Knicks;10352799;SF;203;102;1974-02-09;November 1, 1996
+1996;19;Walter McCarty;New York Knicks;15217495;SF, PF;208;104;1974-02-01;November 3, 1996
+1996;20;Zydrunas Ilgauskas;Cleveland Cavaliers;124487723;C;221;107;1975-06-05;October 31, 1997
+1996;21;Dontae' Jones;New York Knicks;2439736;SF;203;99;1975-06-02;November 2, 1997
+1996;22;Roy Rogers;Vancouver Grizzlies;3298140;PF;208;106;1973-08-19;November 1, 1996
+1996;23;Efthimios Rentzias;Denver Nuggets;3050085;C;211;113;1976-01-11;November 8, 2002
+1996;24;Derek Fisher;Los Angeles Lakers;63238057;PG, SG;185;90;1974-08-09;November 1, 1996
+1996;25;Martin Müürsepp;Utah Jazz;1839320;PF;206;106;1974-09-26;December 21, 1996
+1996;26;Jerome Williams;Detroit Pistons;51077543;SF, PF;206;93;1973-05-10;November 2, 1996
+1996;27;Brian Evans;Orlando Magic;1845325;SF;203;99;1973-09-13;January 28, 1997
+1996;28;Priest Lauderdale;Atlanta Hawks;1890200;C;224;147;1973-08-31;November 2, 1996
+1996;29;Travis Knight;Chicago Bulls;22622500;C;213;106;1974-09-13;November 1, 1996
+1996;30;Othella Harrington;Houston Rockets;24175200;PF, C;206;106;1974-01-31;November 1, 1996
+1996;31;Mark Hendrickson;Philadelphia 76ers;734764;PF;206;99;1974-06-23;November 20, 1996
+1996;32;Ryan Minor;Philadelphia 76ers;0;F;201;99;1974-01-05;
+1996;33;Moochie Norris;Milwaukee Bucks;19173500;PG;185;79;1973-07-27;December 12, 1996
+1996;34;Shawn Harvey;Dallas Mavericks;0;G;193;81;1973-12-31;
+1996;35;Joseph Blair;Seattle SuperSonics;0;C;208;113;1974-06-12;
+1996;36;Doron Sheffer;Los Angeles Clippers;0;G;196;89;1972-03-12;
+1996;37;Jeff McInnis;Denver Nuggets;20043940;PG, SG;193;86;1974-10-22;November 10, 1996
+1996;38;Steve Hamer;Boston Celtics;220000;C;213;111;1973-11-13;January 31, 1997
+1996;39;Russ Millard;Phoenix Suns;0;C;203;108;1973-03-01;
+1996;40;Marcus Mann;Golden State Warriors;0;C;203;111;1973-12-19;
+1996;41;Jason Sasser;Sacramento Kings;2706;SF;201;102;1974-01-13;January 7, 1997
+1996;42;Randy Livingston;Houston Rockets;1339200;PG;193;94;1975-04-02;November 1, 1996
+1996;43;Ben Davis;Phoenix Suns;892216;PF;206;108;1972-12-26;November 7, 1996
+1996;44;Malik Rose;Charlotte Hornets;51088897;PF;201;113;1974-11-23;November 2, 1996
+1996;45;Joe Vogel;Seattle SuperSonics;0;C;211;115;1973-09-15;
+1996;46;Marcus Brown;Portland Trail Blazers;1263294;PG, SG;191;83;1974-04-03;December 29, 1996
+1996;47;Ron Riley;Seattle SuperSonics;0;F;196;92;1973-12-27;
+1996;48;Jamie Feick;Philadelphia 76ers;9897250;PF, C;206;115;1974-07-03;January 10, 1997
+1996;49;Amal McCaskill;Orlando Magic;3655987;C;211;106;1973-10-28;November 27, 1996
+1996;50;Terrell Bell;Houston Rockets;0;C;208;108;1973-12-15;
+1996;51;Chris Robinson;Vancouver Grizzlies;920000;SG;196;90;1974-04-02;November 30, 1996
+1996;52;Mark Pope;Indiana Pacers;4432010;SF, PF;208;106;1972-09-11;November 8, 1997
+1996;53;Jeff Nordgaard;Milwaukee Bucks;242000;PF;201;102;1973-02-23;October 31, 1997
+1996;54;Shandon Anderson;Utah Jazz;49573425;SG, SF;198;94;1973-12-31;November 1, 1996
+1996;55;Ronnie Henderson;Washington Bullets;0;G;193;93;1974-03-29;
+1996;56;Reggie Geary;Cleveland Cavaliers;492250;PG;188;84;1973-08-31;November 1, 1996
+1996;57;Drew Barry;Seattle SuperSonics;412765;PG, SG;196;86;1973-02-17;January 21, 1998
+1996;58;Darnell Robinson;Dallas Mavericks;0;C;211;122;1974-05-30;
+1997;1;Tim Duncan;San Antonio Spurs;245352905;PF, C;211;113;1976-04-25;October 31, 1997
+1997;2;Keith Van Horn;Philadelphia 76ers;88860030;SF, PF;208;99;1975-10-23;December 5, 1997
+1997;3;Chauncey Billups;Boston Celtics;107227720;PG, SG;191;91;1976-09-25;October 31, 1997
+1997;4;Antonio Daniels;Vancouver Grizzlies;49275420;PG, SG;193;88;1975-03-19;October 31, 1997
+1997;5;Tony Battie;Denver Nuggets;57604162;PF, C;211;104;1976-02-11;October 31, 1997
+1997;6;Ron Mercer;Boston Celtics;35230160;SG, SF;201;95;1976-05-18;October 31, 1997
+1997;7;Tim Thomas;New Jersey Nets;97873455;SF, PF;208;104;1977-02-26;October 31, 1997
+1997;8;Adonal Foyle;Golden State Warriors;63361840;C;208;113;1975-03-09;October 31, 1997
+1997;9;Tracy McGrady;Toronto Raptors;162978278;SG, SF;203;95;1979-05-24;October 31, 1997
+1997;10;Danny Fortson;Milwaukee Bucks;42145240;PF, C;201;117;1976-03-27;October 31, 1997
+1997;11;Tariq Abdul-Wahad;Sacramento Kings;37982800;SG;198;101;1974-11-03;November 11, 1997
+1997;12;Austin Croshere;Indiana Pacers;55481586;PF;206;106;1975-05-01;November 20, 1997
+1997;13;Derek Anderson;Cleveland Cavaliers;58973127;SF, SG, PG;196;87;1974-07-18;October 31, 1997
+1997;14;Maurice Taylor;Los Angeles Clippers;53444118;PF, C, SF;206;117;1976-10-30;October 31, 1997
+1997;15;Kelvin Cato;Dallas Mavericks;46568465;PF, C;211;115;1974-08-26;October 31, 1997
+1997;16;Brevin Knight;Cleveland Cavaliers;35557946;PG;178;78;1975-11-08;October 31, 1997
+1997;17;Johnny Taylor;Orlando Magic;3111280;SF;206;99;1974-06-04;November 30, 1997
+1997;18;Chris Anstey;Portland Trail Blazers;2812820;C;213;112;1975-01-01;November 8, 1997
+1997;19;Scot Pollard;Detroit Pistons;38060161;C;211;120;1975-02-12;October 31, 1997
+1997;20;Paul Grant;Minnesota Timberwolves;3060301;C;213;111;1974-01-06;February 5, 1999
+1997;21;Anthony Parker;New Jersey Nets;23401410;SG, SF;198;97;1975-06-19;December 7, 1997
+1997;22;Ed Gray;Atlanta Hawks;2497320;SG;191;95;1975-09-27;October 31, 1997
+1997;23;Bobby Jackson;Seattle SuperSonics;36689368;PG, SG;185;83;1973-03-13;October 31, 1997
+1997;24;Rodrick Rhodes;Houston Rockets;1917200;SG, SF;198;102;1973-09-24;October 31, 1997
+1997;25;John Thomas;New York Knicks;2492118;PF, C;206;120;1975-09-08;October 31, 1997
+1997;26;Charles Smith;Miami Heat;4025648;SG;193;87;1975-08-22;November 11, 1997
+1997;27;Jacque Vaughn;Utah Jazz;11259690;PG, SG;185;86;1975-02-11;October 31, 1997
+1997;28;Keith Booth;Chicago Bulls;2061720;SF;198;102;1974-10-09;November 8, 1997
+1997;30;Serge Zwikker;Houston Rockets;0;C;221;123;1973-04-28;
+1997;31;Mark Sanford;Miami Heat;0;F;206;95;1976-02-07;
+1997;32;Charles O'Bannon;Detroit Pistons;640000;SG;196;94;1975-02-22;November 15, 1997
+1997;33;James Cotton;Denver Nuggets;702000;SG;196;99;1975-12-14;December 2, 1997
+1997;34;Marko Milič;Philadelphia 76ers;592000;SG, SF;198;106;1977-05-07;November 26, 1997
+1997;35;Bubba Wells;Dallas Mavericks;572000;SG;196;104;1974-07-26;November 1, 1997
+1997;36;Kebu Stewart;Philadelphia 76ers;260941;PF;203;108;1973-12-19;December 30, 1997
+1997;37;James Collins;Philadelphia 76ers;242000;SG;193;88;1973-11-05;December 10, 1997
+1997;38;Marc Jackson;Golden State Warriors;24691969;PF, C;208;122;1975-01-16;November 2, 2000
+1997;39;Jerald Honeycutt;Milwaukee Bucks;1060000;PF;206;111;1974-10-20;October 31, 1997
+1997;40;Anthony Johnson;Sacramento Kings;19245614;PG, SG;191;86;1974-10-02;November 1, 1997
+1997;41;Eddie Elisma;Seattle SuperSonics;0;C;206;96;1975-04-09;
+1997;42;Jason Lawson;Denver Nuggets;267250;C;211;108;1974-09-02;December 11, 1997
+1997;43;Stephen Jackson;Phoenix Suns;68627254;SG, PF, SF;203;98;1978-04-05;October 31, 2000
+1997;44;Gordon Malone;Minnesota Timberwolves;0;F;211;97;1974-07-17;
+1997;45;Cedric Henderson;Cleveland Cavaliers;8600000;SF;201;97;1975-03-11;October 31, 1997
+1997;46;God Shammgod;Washington Wizards;242250;PG;183;76;1976-04-29;October 31, 1997
+1997;47;Eric Washington;Orlando Magic;1312000;SG;193;86;1974-03-23;November 1, 1997
+1997;48;Alvin Williams;Portland Trail Blazers;41720992;PG, SG;196;83;1974-08-06;November 4, 1997
+1997;49;Predrag Drobnjak;Washington Wizards;6054971;C;211;122;1975-10-27;November 20, 2001
+1997;50;Alain Digbeu;Atlanta Hawks;0;F;196;95;1975-11-13;
+1997;51;Chris Crawford;Atlanta Hawks;16292000;PF;206;106;1975-05-13;November 14, 1997
+1997;52;DeJuan Wheat;Los Angeles Lakers;1072000;PG;183;74;1973-10-14;October 31, 1997
+1997;53;C.J. Bruton;Vancouver Grizzlies;0;G;188;77;1975-12-13;
+1997;54;Paul Rogers;Los Angeles Lakers;0;C;213;107;1973-09-29;
+1997;55;Mark Blount;Seattle SuperSonics;44649672;C;213;104;1975-11-30;November 1, 2000
+1997;56;Ben Pepper;Boston Celtics;0;C;211;112;1975-07-15;
+1997;57;Nate Erdmann;Utah Jazz;0;G;196;88;1973-11-21;
+1997;58;Roberto Duenas;Chicago Bulls;0;C;218;140;1975-11-01;

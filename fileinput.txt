@@ -1,0 +1,20 @@
+Year;Pick;Name;Team;Earnings;Position;Height;Weight;Born;NBA Debut		
+1989;1;Pervis Ellison;Sacramento Kings;24150000;PF	 C;206;95;1967-04-03;November 14	1989
+1989;2;Danny Ferry;Los Angeles Clippers;44243000;SF	 PF;208;104;1966-10-17;November 2	1990
+1989;3;Sean Elliott;San Antonio Spurs;42426666;SF;203;92;1968-02-02;November 4	1989	
+1989;4;Glen Rice;Miami Heat;68323900;SF;203;97;1967-05-28;		
+1989;5;J.R. Reid;Charlotte Hornets;18071000;PF	 C;206;112;1968-03-31;November 3	1989
+1989;6;Stacey King;Chicago Bulls;9030000;PF	 C;211;104;1967-01-29;November 3	1989
+1989;7;George McCloud;Indiana Pacers;15242150;SF;198;92;1967-05-27;November 3	1989	
+1989;8;Randy White;Dallas Mavericks;3437000;PF;203;108;1967-11-04;November 3	1989	
+1989;9;Tom Hammonds;Washington Bullets;11715000;PF;206;97;1967-03-27;November 3	1989	
+1989;10;Pooh Richardson;Minnesota Timberwolves;17588292;PG;185;81;;November 3	1989	
+1989;11;Nick Anderson;Orlando Magic;42530718;SG	 SF;198;92;1968-01-20;November 4	1989
+1989;12;Mookie Blaylock;;31790000;PG;183;81;1967-03-20;November 3	1989	
+1989;13;Michael Smith;Boston Celtics;1800000;PF;;102;1965-05-19;November 17	1989	
+1989;14;Tim Hardaway;Golden State Warriors;46661390;PG;183;79;1966-09-01;November 3	1989	
+1989;15;Todd Lichti;Denver Nuggets;2460180;SG;193;92;1967-01-08;November 3	1989	
+1989;16;Dana Barros;Seattle SuperSonics;25587500;PGSG;180;73;1967-04-13;November 3	1989
+1989;17;Shawn Kemp;Seattle SuperSonics;91572963;PF	 C;208;104;1969-11-26;November 3	1989
+1989;18;B.J. Armstrong;Chicago Bulls;16380000;PG;188;79;1967-09-09;November 3	1989	
+1989;19;Kenny Payne;Philadelphia 76ers;;SF;203;88;1966-11-25;November 4	1989	
